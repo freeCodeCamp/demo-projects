@@ -13,8 +13,8 @@
     "express": "4.22.3"
   },
   "devDependencies": {
-    "@babel/core": "7.29.19",
-    "@babel/preset-env": "7.29.17",
+    "@babel/core": "7.29.21",
+    "@babel/preset-env": "7.29.20",
     "@babel/preset-react": "7.29.17",
     "@rollup/plugin-babel": "6.1.0",
     "@rollup/plugin-commonjs": "23.0.7",
